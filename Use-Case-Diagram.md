@@ -1,0 +1,1 @@
+[Add image from desktop computer]
