@@ -2,7 +2,7 @@
 
 | Object Classes | Attributes           |
 | -------------- | -------------------- |
-| Quote          | phrase, author, date |
+| Quote          | text, author |
 |                |                      |
 
 ## Domain Class Diagram:
