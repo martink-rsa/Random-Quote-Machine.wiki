@@ -1,0 +1,1 @@
+![Software Components Diagram](https://user-images.githubusercontent.com/52622303/73679382-f66a9000-46c2-11ea-8d44-c032bb3fe376.png)
